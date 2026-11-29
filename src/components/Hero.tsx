@@ -20,7 +20,7 @@ export default function Hero() {
             <div className="inline-flex items-center gap-2 px-3 py-1 bg-white/[0.04] border border-white/10 rounded-full">
               <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
               <span className="text-[11px] uppercase tracking-[0.2em] text-ivory-200 font-sans">
-                SPECIAL LAUNCH OFFER &bull; FLAT 60% OFF
+                SPECIAL LAUNCH OFFER &bull; FLAT 56% OFF
               </span>
             </div>
 
@@ -79,11 +79,11 @@ export default function Hero() {
                     60 ML &bull; EAU DE PARFUM
                   </p>
                   <p className="font-serif text-base text-ivory-100">
-                    Now ₹799 <span className="text-xs text-ivory-400 line-through ml-1.5">₹1,999</span>
+                    Now ₹799 <span className="text-xs text-ivory-400 line-through ml-1.5">₹1,799</span>
                   </p>
                 </div>
                 <span className="text-[10px] uppercase tracking-wider font-semibold text-emerald-400 border border-emerald-500/30 px-2 py-0.5">
-                  60% OFF
+                  56% OFF
                 </span>
               </div>
             </div>

@@ -7,7 +7,7 @@ Luxury, modern, responsive frontend website for **Gazza Perfumes** — Fragrance
 - **Typography**: Cormorant Garamond & Plus Jakarta Sans
 - **Catalog**: 7 inspired perfumes with official bottle & box packaging
 - **Conversion Flow**: Direct one-click ordering to WhatsApp (+91 9048686786) with pre-filled messages
-- **Offer**: Flat 60% OFF (₹799)
+- **Offer**: Flat 56% OFF (₹799, MRP ₹1,799)
 
 ## Getting Started
 

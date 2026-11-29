@@ -18,9 +18,9 @@ export default function ProductCard({ product, priority = false }: ProductCardPr
     <article className="group flex flex-col justify-between bg-onyx-900 border border-white/[0.08] transition-all duration-300 hover:border-white/20 hover:bg-onyx-850">
       {/* 1. Large Product Image (Main Visual Element) */}
       <div className="relative aspect-square w-full overflow-hidden bg-onyx-950">
-        {/* 60% OFF Badge */}
+        {/* Discount Badge */}
         <div className="absolute top-3 right-3 z-10 px-2.5 py-1 bg-onyx-950/90 backdrop-blur-md border border-garnet-700/60 text-[10px] uppercase font-sans tracking-[0.2em] text-ivory-50 font-semibold">
-          60% OFF
+          {product.discountPercentage}% OFF
         </div>
 
         <Image
